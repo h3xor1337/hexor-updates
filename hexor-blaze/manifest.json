@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "product": "HEXOR BLAZE",
+  "beta": {
+    "version": "1.0.0-beta.1",
+    "url": "https://github.com/h3xor1337/hexor-updates/releases/download/hexor-layer-v1.0.0-beta.1/hexor-blaze-layer-1.0.0-beta.1.zip",
+    "sha256": "7a0aa6612b53759eff5073d38eac80d986c3e5dd705ed30bcb7e2df28b6e058b",
+    "supportedVendor": "10.3.2",
+    "releasedUtc": "2026-12-03T06:55:00Z"
+  },
+  "stable": {
+    "version": "1.0.0-beta.1",
+    "url": "https://github.com/h3xor1337/hexor-updates/releases/download/hexor-layer-v1.0.0-beta.1/hexor-blaze-layer-1.0.0-beta.1.zip",
+    "sha256": "7a0aa6612b53759eff5073d38eac80d986c3e5dd705ed30bcb7e2df28b6e058b",
+    "supportedVendor": "10.3.2",
+    "releasedUtc": "2026-12-03T06:55:00Z",
+    "note": "drill: stable temporarily mirrors beta for the live updater test; pin back after validation"
+  }
+}

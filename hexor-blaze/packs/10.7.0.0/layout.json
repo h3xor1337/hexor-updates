@@ -1,0 +1,16 @@
+{
+  "vendorVersion": "10.3.2",
+  "window": { "width": 480, "height": 377 },
+  "rememberToggle": { "x": 34, "y": 220, "w": 84, "h": 46, "pill": { "x": 40, "y": 235, "w": 42, "h": 22 } },
+  "checkboxDraw": { "boxX": 44, "boxY": 238, "boxSize": 18, "labelX": 70, "labelY": 240, "label": "Remember key" },
+  "keyInput": { "x": 34, "y": 180, "w": 412, "h": 37, "borderBottomY": 217 },
+  "signInButton": { "x": 34, "y": 277, "w": 412, "h": 40 },
+  "linksRow": { "coverX": 110, "coverY": 324, "coverW": 260, "coverH": 32,
+                "textY": 327, "fontSize": 12.5,
+                "websiteSpan": [183, 227], "supportSpan": [253, 296] },
+  "strips": { "site": { "x": 179, "y": 326, "w": 48, "h": 22 },
+              "support": { "x": 249, "y": 326, "w": 50, "h": 22 } },
+  "underlines": { "site": { "x": 183, "y": 344, "w": 44 }, "support": { "x": 253, "y": 344, "w": 43 } },
+  "versionLine": { "textY": 343, "fontSize": 11 },
+  "headerImage": "C:\\HB.png"
+}

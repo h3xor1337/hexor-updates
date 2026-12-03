@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
-    "generatedUtc":  "2026-12-03T17:47:11Z",
+    "generatedUtc":  "2026-12-03T17:56:57Z",
     "packs":  [
                   {
                       "packId":  "10.6.0.0",
                       "baseUrl":  "https://raw.githubusercontent.com/h3xor1337/hexor-updates/main/hexor-blaze/packs/10.6.0.0",
                       "packFiles":  {
-                                        "pack.json":  "9071b200a80ffed0095210642d0cf69df108fb7603b33fd0b4b49cc22a1a8a61",
-                                        "fingerprint.json":  "b4b40ee02f34311e3af10e58a386a4b681d7a0927cc60457ab2cd5c848bdc34b",
-                                        "layout.json":  "dfd5bf044abefdd0e6bf225d54e73d51b58def30f2fc1aa060235acd7f46375d"
+                                        "pack.json":  "b05d2ce5fa1e469b7b9f883e7eb83888d5bb804ad9b37f745f3b8eadecb7dc9c",
+                                        "fingerprint.json":  "a622e082dc3b336cc45c15a05537152c8b9a196a2f75de1e3f0f81809d1e2840",
+                                        "layout.json":  "3f480adcb8c3b66aae813e749053a572fc37d243b4ee5caf812d561aba7ffde0"
                                     },
                       "vendorFingerprint":  {
                                                 "bzd-core.dll":  "543bbca162f7f4f671b7924d7a82a8f308469499f492a6b6db80370663e1a795",
@@ -21,7 +21,7 @@
                                                 "catalog.json":  "698391d26cb84b1fca729e2155cf1e836cb8ea79f57a168fa7881d9664fcba5a",
                                                 "servers.json":  "635c16366e645a4af6bfc4eb1c8a601fa49f8a99f6afd207a8d5ff9321d511c6"
                                             },
-                      "publishedUtc":  "2026-12-03T17:47:11Z"
+                      "publishedUtc":  "2026-12-03T17:56:57Z"
                   }
               ]
 }

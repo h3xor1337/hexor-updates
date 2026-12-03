@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "product":  "HEXOR BLAZE",
     "stable":  {
-                   "version":  "1.0.5",
-                   "url":  "https://raw.githubusercontent.com/h3xor1337/hexor-updates/main/hexor-blaze/layers/hexor-blaze-layer-1.0.5.zip",
-                   "sha256":  "d00eebcf1e590faab4e2f9a3412ce121dde772dae9a647400d3154ffb18fdcc9",
-                   "bytes":  7709754,
+                   "version":  "1.0.6",
+                   "url":  "https://raw.githubusercontent.com/h3xor1337/hexor-updates/main/hexor-blaze/layers/hexor-blaze-layer-1.0.6.zip",
+                   "sha256":  "0613269a38485a46275ca366d462f69f11076dd2e86eab5d6a1aa114ccbe8fa2",
+                   "bytes":  7711482,
                    "supportedVendor":  "10.6.0.0",
-                   "releasedUtc":  "2026-12-03T21:42:16Z"
+                   "releasedUtc":  "2026-12-03T22:09:43Z"
                }
 }

@@ -1,0 +1,27 @@
+{
+    "schemaVersion":  1,
+    "generatedUtc":  "2026-12-03T17:47:11Z",
+    "packs":  [
+                  {
+                      "packId":  "10.6.0.0",
+                      "baseUrl":  "https://raw.githubusercontent.com/h3xor1337/hexor-updates/main/hexor-blaze/packs/10.6.0.0",
+                      "packFiles":  {
+                                        "pack.json":  "9071b200a80ffed0095210642d0cf69df108fb7603b33fd0b4b49cc22a1a8a61",
+                                        "fingerprint.json":  "b4b40ee02f34311e3af10e58a386a4b681d7a0927cc60457ab2cd5c848bdc34b",
+                                        "layout.json":  "dfd5bf044abefdd0e6bf225d54e73d51b58def30f2fc1aa060235acd7f46375d"
+                                    },
+                      "vendorFingerprint":  {
+                                                "bzd-core.dll":  "543bbca162f7f4f671b7924d7a82a8f308469499f492a6b6db80370663e1a795",
+                                                "native/aion2-helper.dll":  "257f60a70d43e40488704c7d061cd41de35513cf1159b702e8ebd9d0cda9dd37",
+                                                "proxy-engine/BlazerdEngine.Host.exe":  "1c2e3470e39d87c5ebddcdfc3b1447269f13c004017fb7fde5a1995de6a10deb",
+                                                "proxy-engine/socksify.dll":  "712166ce9952310ffd9084a81ff3f6e909921ccf7acf2a2c8a32b435bd5d72f0",
+                                                "Qt6Core.dll":  "0cc62e841959fb8f6d366ea116c6f6bbc273e30f0ef90d8aa2e4adeb81fd63f8",
+                                                "Qt6Widgets.dll":  "d34ef78b3d3b5506ee8279ce6efbfc263d773b74860af76e66b0715346897a3a",
+                                                "QuestLua/package/sealed/sealed_manifest.json":  "127aa1eac1b0579d02e573c064e0df70db3a0e65b25a35d20d71b5558dd2256e",
+                                                "catalog.json":  "698391d26cb84b1fca729e2155cf1e836cb8ea79f57a168fa7881d9664fcba5a",
+                                                "servers.json":  "635c16366e645a4af6bfc4eb1c8a601fa49f8a99f6afd207a8d5ff9321d511c6"
+                                            },
+                      "publishedUtc":  "2026-12-03T17:47:11Z"
+                  }
+              ]
+}

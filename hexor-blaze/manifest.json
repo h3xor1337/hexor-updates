@@ -11,7 +11,7 @@
  "stable": {
   "version": "1.0.0",
   "url": "https://github.com/h3xor1337/hexor-updates/releases/download/hexor-layer-v1.0.0/hexor-blaze-layer-1.0.0.zip",
-  "sha256": "a5d9f61ecbdb3af6da14e3aa57ed6baef04d39f1b95118ce00a9193283c31def",
+  "sha256": "cc46f6542727bd6452a4bbe18f7382c8d6f3855cdb85178d814dfe5304ab3133",
   "supportedVendor": "10.3.2",
   "releasedUtc": "2026-12-03T08:10:00Z"
  }

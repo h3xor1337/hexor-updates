@@ -4,9 +4,9 @@
     "stable":  {
                    "version":  "1.0.19",
                    "url":  "https://raw.githubusercontent.com/h3xor1337/hexor-updates/main/hexor-blaze/layers/hexor-blaze-layer-1.0.19.zip",
-                   "sha256":  "52632adf82a663929dd0ae846e4a8d5b61fd421d6b90fa80be0f26745acae994",
-                   "bytes":  7819048,
+                   "sha256":  "c25541aeb8263e41b7b77692e9d557e3a9732f4e0d9bcff34b04b6c292a74eb2",
+                   "bytes":  7820199,
                    "supportedVendor":  "10.9.0.0",
-                   "releasedUtc":  "2026-12-04T22:16:06Z"
+                   "releasedUtc":  "2026-12-04T22:16:57Z"
                }
 }
